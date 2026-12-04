@@ -1,5 +1,3 @@
-# Energy-Utilities-Project-Management-Portfolio
-
 # Energy and Utilities Project Management Portfolio
 
 ## Professional Overview
